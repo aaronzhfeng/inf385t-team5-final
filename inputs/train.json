@@ -1,0 +1,7 @@
+{
+  "data_path": "/mnt_data/hf/hub/datasets--voidful--MuSiQue/snapshots/a7d9f9adf6191604fc67cde318ee1a86fcf7babc/musique_full_v1.0_train.jsonl",
+  "model_path": "/mnt_data/hf/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dataset_sha256": "b1cd998f7e0e2838d6fda024e4ad1eb0e7fc3edefdadb0bd9b5b10b0907f2034",
+  "dataset_revision": "a7d9f9adf6191604fc67cde318ee1a86fcf7babc",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+}

@@ -1,0 +1,17 @@
+raw/
+data/
+hf/
+venv/
+.venv/
+runs/
+*.safetensors
+*.bin
+*.parquet
+__pycache__/
+node_modules/
+.venv/
+*.jpg
+*.pdf
+vpy/
+tthumb/
+assets/ut-template.pptx

@@ -1,0 +1,1 @@
+You will read a set of paragraphs and a question. If the paragraphs contain every fact needed to answer the question, give the short answer. If a needed fact is missing, do not guess: ask one question for the missing fact.

@@ -1,0 +1,52 @@
+{
+  "items": 20,
+  "parse_rate": 1.0,
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.22.1",
+    "peft": "0.21.2",
+    "fla-core": "0.6.0",
+    "numpy": "2.5.4",
+    "huggingface-hub": "2.4.0",
+    "triton": "3.4.0"
+  },
+  "card": "NVIDIA A100-SXM4-80GB",
+  "prefill_tokens": 163414,
+  "prefill_seconds": 19.597423070576042,
+  "prefill_tokens_per_second": 8338.545298098556,
+  "peak_allocated_GB": 19.432020992,
+  "peak_reserved_GB": 38.623248384,
+  "inference_wall_seconds": 43.0638210978359,
+  "instruction_sha256": "3026c88f383c1384e3e677edfe03e21c09f52fcfc6d344fb7d72224dad6fb63d",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dataset_revision": "a7d9f9adf6191604fc67cde318ee1a86fcf7babc",
+  "dataset_sha256": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+  "batch_size": 4,
+  "git_sha": "5049f7e1048884684c30c281ae9a0991f9eb0907",
+  "variant": "checklist",
+  "shard_index": 0,
+  "shard_count": 1,
+  "max_new_tokens": 256,
+  "fewshot": 4,
+  "fewshot_file": "inputs/fewshot_k4.jsonl",
+  "fewshot_sha256": "f8c4506316bc8e2dbba70dd9aec29c3945e966f35b7198b0653205fae92cd4b5",
+  "fewshot_ids": [
+    [
+      "2hop__651680_493912",
+      "complete"
+    ],
+    [
+      "3hop1__67990_273273_23893",
+      "complete"
+    ],
+    [
+      "2hop__143153_291518",
+      "deficient"
+    ],
+    [
+      "2hop__222321_493912",
+      "deficient"
+    ]
+  ]
+}

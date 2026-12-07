@@ -1,0 +1,1 @@
+You will read a set of paragraphs, a question, and a numbered list of sub-questions that together answer the question. For each sub-question, decide whether the paragraphs settle it. If they do, give the short answer. If they do not, mark it missing. Then either give the final answer, or, if a fact is missing, ask one question for the missing fact.

@@ -1,0 +1,31 @@
+{
+  "items": 20,
+  "parse_rate": 1.0,
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.22.1",
+    "peft": "0.21.2",
+    "fla-core": "0.6.0",
+    "numpy": "2.5.4",
+    "huggingface-hub": "2.4.0",
+    "triton": "3.4.0"
+  },
+  "card": "NVIDIA A100-SXM4-80GB",
+  "prefill_tokens": 55616,
+  "prefill_seconds": 6.93375978898257,
+  "prefill_tokens_per_second": 8021.045102885061,
+  "peak_allocated_GB": 13.586207744,
+  "peak_reserved_GB": 23.196598272,
+  "inference_wall_seconds": 31.686597061809152,
+  "instruction_sha256": "3026c88f383c1384e3e677edfe03e21c09f52fcfc6d344fb7d72224dad6fb63d",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dataset_revision": "a7d9f9adf6191604fc67cde318ee1a86fcf7babc",
+  "dataset_sha256": "b1cd998f7e0e2838d6fda024e4ad1eb0e7fc3edefdadb0bd9b5b10b0907f2034",
+  "batch_size": 4,
+  "git_sha": "e2500fde8c89faa450b226d0a920f891c732f650",
+  "variant": "checklist",
+  "shard_index": 0,
+  "shard_count": 1,
+  "max_new_tokens": 256
+}

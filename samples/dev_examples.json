@@ -1,0 +1,1484 @@
+[
+  {
+    "category": "false_settled",
+    "id": "3hop2__90098_60649_10557",
+    "question": "What was the language from which the last name Sylvester originates during the era of the Frankish king who formed the Holy Roman Empire later known as?",
+    "sub_questions": [
+      "where does the last name sylvester come from",
+      "what was the name of the frankish king who formed the holy roman empire",
+      "What was the #1 of #2 's era later known as?"
+    ],
+    "gold_statuses": [
+      "missing",
+      "settled",
+      "settled"
+    ],
+    "raw_output": "1. settled: missing\n2. settled: Charlemagne\n3. settled: missing\nFinal: Request: What was the era later known as during which the Frankish king formed the Holy Roman Empire?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "missing",
+        "Charlemagne",
+        "missing"
+      ],
+      "final_kind": "Request",
+      "final_text": "What was the era later known as during which the Frankish king formed the Holy Roman Empire?"
+    },
+    "paragraph_titles": [
+      "Greeks",
+      "Germans",
+      "East Prussia",
+      "Kingdom Come: Deliverance",
+      "Gallia Belgica",
+      "Electorate of Baden",
+      "Switzerland",
+      "House of Luxembourg",
+      "Archbishopric of Magdeburg",
+      "Battle of the Frigidus",
+      "Holy Roman Empire",
+      "Electorate of Bavaria",
+      "Charlemagne",
+      "County of Burgundy",
+      "Verdun",
+      "Middle Ages",
+      "Battle of Jüterbog",
+      "Alboin",
+      "Maria Theresa of Naples and Sicily",
+      "Isenburg-Wied"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__384238_74735",
+    "question": "What song did Paul McCartney write for Sean Lennon's siblings?",
+    "sub_questions": [
+      "Sean Lennon >> sibling",
+      "what song did paul mccartney wrote for #1"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Sean\n2. settled: Into the Sun\nFinal: Request: What song did Paul McCartney write for Sean Lennon's siblings?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Sean",
+        "Into the Sun"
+      ],
+      "final_kind": "Request",
+      "final_text": "What song did Paul McCartney write for Sean Lennon's siblings?"
+    },
+    "paragraph_titles": [
+      "The Beatles",
+      "Lennon–McCartney",
+      "It's for You",
+      "Wah-Wah (song)",
+      "You've Got to Hide Your Love Away",
+      "Michelle (song)",
+      "Because (Beatles song)",
+      "All You Need Is Love",
+      "Early 1970",
+      "Penny Lane",
+      "Tip of My Tongue",
+      "Good Night (Beatles song)",
+      "A Hard Day's Night (film)",
+      "Julian Lennon",
+      "We Can Work It Out",
+      "Close At Hand",
+      "I Want to Hold Your Hand",
+      "Live and Let Die (song)",
+      "Lennon–McCartney",
+      "Into the Sun (Sean Lennon album)"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__156700_73244",
+    "question": "Where is the origin of the river that Kraai River is a tributary of?",
+    "sub_questions": [
+      "What is Kraai River a tributary of?",
+      "where is the origin of #1"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Orange River\n2. settled: in the mountains south of Lesotho\nFinal: Request: Where is the origin of the Orange River?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Orange River",
+        "in the mountains south of Lesotho"
+      ],
+      "final_kind": "Request",
+      "final_text": "Where is the origin of the Orange River?"
+    },
+    "paragraph_titles": [
+      "Paute River",
+      "Tambopata River",
+      "Dep River",
+      "Chilako River",
+      "Płoska",
+      "Bolshaya Lyampa",
+      "Podkumok River",
+      "Arghistan River",
+      "Loimijoki",
+      "Runde River",
+      "Kraai River",
+      "Treur River",
+      "Sandy River (South Carolina)",
+      "Gomti River",
+      "Lučina (river)",
+      "Mearim River",
+      "Sharzhenga River",
+      "Kwe Kwe River",
+      "Tatarka River",
+      "Lubefu River"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__2416_53663",
+    "question": "Where is the river that the engine pumped water from located in the world?",
+    "sub_questions": [
+      "From what river did the engine pump water?",
+      "where is #1 located in the world"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Nile River\n2. settled: Egypt\nFinal: The Nile River is located in Egypt.",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Nile River",
+        "Egypt"
+      ],
+      "final_kind": "Final",
+      "final_text": "The Nile River is located in Egypt."
+    },
+    "paragraph_titles": [
+      "Steam engine",
+      "Mekong",
+      "Pub",
+      "Belmeken Hydro Power Plant",
+      "Pub",
+      "Mamaroneck River",
+      "Steam engine",
+      "Bethlehem Waterworks",
+      "Davis Island Lock and Dam Site",
+      "Alblasserdam",
+      "Solar energy",
+      "San Pablo Bay",
+      "Tucson, Arizona",
+      "Steam power during the Industrial Revolution",
+      "Rainy River (Michigan)",
+      "Steam engine",
+      "Paris",
+      "Tyazhely Sputnik",
+      "Steam engine",
+      "Fire and Water (sculpture)"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__14092_8311",
+    "question": "When was John's eldest son crowned?",
+    "sub_questions": [
+      "Who was John's eldest son?",
+      "When was #1 crowned?"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Henry III\n2. settled: majority of the 13th century\nFinal: Request: When was Henry III crowned?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Henry III",
+        "majority of the 13th century"
+      ],
+      "final_kind": "Request",
+      "final_text": "When was Henry III crowned?"
+    },
+    "paragraph_titles": [
+      "John Petrie",
+      "Arthur Chichester, 1st Baron Templemore",
+      "John Benjamin Sainsbury",
+      "John, King of England",
+      "John Churchill, Marquess of Blandford",
+      "Succession to the British throne",
+      "Duryodhana",
+      "Sir William Maule",
+      "George Egerton, 2nd Earl of Ellesmere",
+      "Walter Calverley",
+      "Zhao Jiande",
+      "James Gooderham Worts",
+      "Wondosson Kassa",
+      "John II of Jerusalem",
+      "John Bigelow Jr.",
+      "Galdan Tseren",
+      "Philo Remington",
+      "Pernell Roberts",
+      "Louis Lully",
+      "John Wedgwood (horticulturist)"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__347_59409",
+    "question": "Who was the person who acquired the parent company of the music service Beyonce owns part of talking about in the song Cry?",
+    "sub_questions": [
+      "Who acquired the parent company of the music service Beyoncé owns part of?",
+      "who was #1 talking about in song cry"
+    ],
+    "gold_statuses": [
+      "missing",
+      "settled"
+    ],
+    "raw_output": "1. settled: Tidal\n2. settled: Jay-Z\nFinal: Request: Who acquired the parent company of Tidal?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Tidal",
+        "Jay-Z"
+      ],
+      "final_kind": "Request",
+      "final_text": "Who acquired the parent company of Tidal?"
+    },
+    "paragraph_titles": [
+      "Heaven (Beyoncé song)",
+      "I Guess I'll Have to Cry, Cry, Cry",
+      "The Trouble with Love Is",
+      "Sony Music",
+      "A Star Is Born (2018 film)",
+      "Cape plc",
+      "WJLD",
+      "Body Talk Pt. 2",
+      "I'll Cry If I Want To",
+      "Comcast",
+      "Beyoncé",
+      "WDBC",
+      "Bally Manufacturing",
+      "Beyoncé",
+      "Schlotzsky's",
+      "Bergen Air Transport",
+      "I'll Cry If I Want To",
+      "LSI Corporation",
+      "Beyoncé",
+      "Song Cry"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__398344_85513",
+    "question": "When is the next episode of the series that Steven the Sword Fighter is a part of being released?",
+    "sub_questions": [
+      "Steven the Sword Fighter >> part of the series",
+      "when is the next #1 episode being released"
+    ],
+    "gold_statuses": [
+      "missing",
+      "settled"
+    ],
+    "raw_output": "1. settled: Fire Emblem\n2. missing\nFinal: Request: When is the next episode of Fire Emblem being released?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "missing"
+      ],
+      "answers": [
+        "Fire Emblem",
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "When is the next episode of Fire Emblem being released?"
+    },
+    "paragraph_titles": [
+      "Caged (TV series)",
+      "Australia's Next Top Model (season 7)",
+      "The Dauphin (Star Trek: The Next Generation)",
+      "Sword Art Online",
+      "Fable Heroes",
+      "Freeway Fighter",
+      "The Man in the High Castle (TV series)",
+      "List of Sword Art Online episodes",
+      "List of Steven Universe episodes",
+      "Super Chinese Fighter EX",
+      "Fire Emblem",
+      "Didn't We Almost Have It All?",
+      "List of Star Wars Rebels episodes",
+      "List of Doc Martin episodes",
+      "What Will Happen to the Gang Next Year?",
+      "The Sopranos (season 6)",
+      "Naruto: Shippuden (season 7)",
+      "The Sopranos (season 6)",
+      "Next Caller (TV series)",
+      "List of Judge John Deed episodes"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__14078_49084",
+    "question": "Who plays the person with the same name as he who was caught by surprise in Once Upon a Time?",
+    "sub_questions": [
+      "Who was caught by surprised?",
+      "who plays #1 in once upon a time"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Fernand\n2. settled: Henry Cavill\nFinal: Request: Who is Fernand?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Fernand",
+        "Henry Cavill"
+      ],
+      "final_kind": "Request",
+      "final_text": "Who is Fernand?"
+    },
+    "paragraph_titles": [
+      "Once Upon a Time in China III",
+      "Emilie de Ravin",
+      "Anne of Green Gables (1985 film)",
+      "Battle of the Bulge",
+      "Tony Amendola",
+      "Beverley Elliott",
+      "Yes Minister",
+      "Paris by Night (1988 film)",
+      "Nil Darpan",
+      "Freddie Stroma",
+      "Michael Raymond-James",
+      "Caught in the Rain",
+      "Catching Milat",
+      "March to Quebec",
+      "Theatre of the Absurd",
+      "The Count of Monte Cristo (2002 film)",
+      "John, King of England",
+      "Wopamo Osaisai",
+      "Sebastian Stan",
+      "Pope Paul VI"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__245835_762148",
+    "question": "Who is part of the group performing Ask the Fish?",
+    "sub_questions": [
+      "Ask the Fish >> performer",
+      "#1 >> has part"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Leftover Salmon\n2. settled: Yes\nFinal: Leftover Salmon",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Leftover Salmon",
+        "Yes"
+      ],
+      "final_kind": "Final",
+      "final_text": "Leftover Salmon"
+    },
+    "paragraph_titles": [
+      "Madagascar (2005 film)",
+      "Fish slice",
+      "You Asked for It",
+      "Neon Cross",
+      "Goldstripe rasbora",
+      "Huntington State Park",
+      "United States Fish and Wildlife Service",
+      "Evolution of fish",
+      "Classical music",
+      "John Horrocks (fisherman)",
+      "Fish Islands",
+      "Godsmack",
+      "Back River (Virginia)",
+      "Brunswick Boat Group",
+      "Clayton Lake State Park",
+      "Lambert's Bay",
+      "The Beatles' rooftop concert",
+      "Ukrainian gudgeon",
+      "Evolution of fish",
+      "Ask the Fish"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__403712_793210",
+    "question": "Who is the father of Edward Baring, 1st Baron Revelstoke's father?",
+    "sub_questions": [
+      "Edward Baring, 1st Baron Revelstoke >> father",
+      "#1 >> father"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Henry Baring\n2. settled: Henry Baring\nFinal: Henry Baring",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Henry Baring",
+        "Henry Baring"
+      ],
+      "final_kind": "Final",
+      "final_text": "Henry Baring"
+    },
+    "paragraph_titles": [
+      "David Profumo",
+      "Alice Through the Looking Glass (2016 film)",
+      "Victor Lake Provincial Park",
+      "Pierre de Coubertin",
+      "Edward Lea",
+      "England in the Middle Ages",
+      "Robert Curthose",
+      "University of Notre Dame",
+      "Wars of the Roses",
+      "Benjamin Khor",
+      "Edward Parker, 12th Baron Morley",
+      "Tom Baring",
+      "Princes in the Tower",
+      "Cyril Connolly",
+      "Jerningham Wakefield",
+      "Elizabeth II",
+      "Father Brown, Detective",
+      "List of Pirates of the Caribbean characters",
+      "Taboo (2017 TV series)",
+      "Raymond Emerson"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__25344_88628",
+    "question": "In True Grit, who did the star play?",
+    "sub_questions": [
+      "Who starred in True Grit?",
+      "who did #1 play in true grit"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Jeff Bridges, Matt Dillon, Tom Wilkinson, Hailee Steinfeld, Natasha Lyonne, Ben Mendelsohn, Josh Brolin, Leslie Stevens, John Malkovich, Kim Coates, Laurence Fishburne, John Lithgow, Ben Whishaw, Jeff Daniels, John Hawkes, John Goodman, Tim Blake Nelson, Josh Peck, Laura Dern, John Travolta, Jeff Bridges, Matt Dillon, Tom Wilkinson, Hailee Steinfeld, Natasha Lyonne, Ben Mendelsohn, Josh Brolin, Leslie Stevens, John Malkovich, Kim Coates, Laurence Fishburne, John Lithgow, Jeff Daniels, John Hawkes, John Goodman, Tim Blake Nelson, Josh Peck, Laura Dern, John Travolta\n2. settled: Jeff Bridges played the character Rooster Cogburn.\nFinal: Request: What character did Jeff Bridges play in True Grit?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Jeff Bridges, Matt Dillon, Tom Wilkinson, Hailee Steinfeld, Natasha Lyonne, Ben Mendelsohn, Josh Brolin, Leslie Stevens, John Malkovich, Kim Coates, Laurence Fishburne, John Lithgow, Ben Whishaw, Jeff Daniels, John Hawkes, John Goodman, Tim Blake Nelson, Josh Peck, Laura Dern, John Travolta, Jeff Bridges, Matt Dillon, Tom Wilkinson, Hailee Steinfeld, Natasha Lyonne, Ben Mendelsohn, Josh Brolin, Leslie Stevens, John Malkovich, Kim Coates, Laurence Fishburne, John Lithgow, Jeff Daniels, John Hawkes, John Goodman, Tim Blake Nelson, Josh Peck, Laura Dern, John Travolta",
+        "Jeff Bridges played the character Rooster Cogburn."
+      ],
+      "final_kind": "Request",
+      "final_text": "What character did Jeff Bridges play in True Grit?"
+    },
+    "paragraph_titles": [
+      "Normal (New Girl)",
+      "Turner Classic Movies",
+      "Super Grit Cowboy Band",
+      "Law & Order True Crime",
+      "True Lies (The Vampire Diaries)",
+      "Sun path",
+      "The Hunley",
+      "To Face Her Past",
+      "True Heart Susie",
+      "True North Mortgage",
+      "83rd Academy Awards",
+      "A True Mob Story",
+      "Liberated Hands",
+      "Law & Order True Crime",
+      "If It Wasn't True",
+      "Marcus Nilson",
+      "Sathya Vaakku",
+      "Held Hostage",
+      "To Catch a Killer",
+      "The Romantic Story of Margaret Catchpole"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "3hop1__103440_443779_52195",
+    "question": "Kiwil's birth country participated in a Commission of Truth and Friendship. Who is the president of the other country that participated?",
+    "sub_questions": [
+      "What is Kiwil's country of original?",
+      "#1 –Timor Leste Commission of Truth and Friendship >> country",
+      "who is the president of newly declared independent country #2"
+    ],
+    "gold_statuses": [
+      "settled",
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Indonesia\n2. settled: East Timor\n3. settled: Susilo Bambang Yudhoyono\nFinal: Susilo Bambang Yudhoyono",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Indonesia",
+        "East Timor",
+        "Susilo Bambang Yudhoyono"
+      ],
+      "final_kind": "Final",
+      "final_text": "Susilo Bambang Yudhoyono"
+    },
+    "paragraph_titles": [
+      "Kiwil",
+      "Made in USA",
+      "Statue of Liberty",
+      "Southeast Asia",
+      "My Little Pony: Friendship Is Magic (season 8)",
+      "Latvian Soviet Socialist Republic",
+      "List of island countries",
+      "Estonia",
+      "Football for Friendship",
+      "Election Commission of India",
+      "Royal Institute of British Architects",
+      "Leaders of the Vietnam War",
+      "Indonesia",
+      "Shark sanctuary",
+      "Estonia",
+      "2010 Afghan parliamentary election",
+      "Decolonization of the Americas",
+      "Independence Day (United States)",
+      "Indonesia–Timor Leste Commission of Truth and Friendship",
+      "Republic of the Congo"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__742831_156034",
+    "question": "Of which river is the river Kichi Sipi Bridge crosses a tributary?",
+    "sub_questions": [
+      "Kichi Sipi Bridge >> crosses",
+      "What is #1 a tributary of?"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Nelson River\n2. settled: Canada\nFinal: Canada",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Nelson River",
+        "Canada"
+      ],
+      "final_kind": "Final",
+      "final_text": "Canada"
+    },
+    "paragraph_titles": [
+      "Blackfriars Railway Bridge",
+      "Gaskins Run",
+      "Mapo Bridge",
+      "Rock Island Bridge (Kansas City, Kansas)",
+      "16th Avenue Bailey Bridge",
+      "Mud Run (Green Creek tributary)",
+      "Hohenzollern Bridge",
+      "Dartford Crossing",
+      "Skjervøy Bridge",
+      "Kichi Sipi Bridge",
+      "Wami Bridge",
+      "Saint-Maurice River",
+      "Mei River",
+      "John Basilone Veterans Memorial Bridge",
+      "Bridge in Clinton Township",
+      "Pont de Vieille-Brioude",
+      "Gasworks Bridge",
+      "Nanjing",
+      "La Crosse Rail Bridge",
+      "West Branch Run"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__335418_279684",
+    "question": "What team was Anna Benson's husband on?",
+    "sub_questions": [
+      "Anna Benson >> spouse",
+      "#1 >> member of sports team"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Kris Benson\n2. settled: Major League Baseball pitcher\nFinal: Request: What team was Kris Benson on?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Kris Benson",
+        "Major League Baseball pitcher"
+      ],
+      "final_kind": "Request",
+      "final_text": "What team was Kris Benson on?"
+    },
+    "paragraph_titles": [
+      "Ann Arbor, Michigan",
+      "Raleigh, North Carolina",
+      "Binnaz Uslu",
+      "T&TEC Sports Club",
+      "2009 Generali Ladies Linz – Doubles",
+      "Alvin and the Chipmunks: The Road Chip",
+      "Erskine College",
+      "Saint Helena",
+      "Wes Schulmerich",
+      "Bahrain SC",
+      "Jenny Benson",
+      "Anne, Princess Royal",
+      "University of Notre Dame",
+      "Tuvalu",
+      "Joseph Cogels",
+      "Anna Hedh",
+      "Kabaddi",
+      "Bennigsen Beavers",
+      "Anna Benson",
+      "Sports in Canada"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__557284_160249",
+    "question": "Which years did the war with Antigone's spouse occur?",
+    "sub_questions": [
+      "Antigone >> spouse",
+      "In which years did the war with #1 occur?"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Antigone (Paragraph 10)\n2. settled: 295–272 BC\nFinal: 295–272 BC",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Antigone (Paragraph 10)",
+        "295–272 BC"
+      ],
+      "final_kind": "Final",
+      "final_text": "295–272 BC"
+    },
+    "paragraph_titles": [
+      "Haemon",
+      "George Wickham",
+      "Ehden massacre",
+      "Epigoni",
+      "True Detective (season 2)",
+      "Into the White",
+      "John Cecil Jones",
+      "Israel",
+      "Nainital",
+      "Ptolemy (son of Pyrrhus)",
+      "Wedding ring",
+      "Molly Price",
+      "Witney Carson",
+      "United States Secret Service",
+      "Estate tax in the United States",
+      "Battle of La Roche-l'Abeille",
+      "Nicolò Sagredo",
+      "Laura Tobin",
+      "Battle of Dover (1863)",
+      "Northern Seven Years' War"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__37353_23241",
+    "question": "According to Pew in 2010, what percent of Nigeria's population was the people who conquered the Eastern provinces of the Byzantine empire?",
+    "sub_questions": [
+      "Who conquered the Eastern Provinces of the Byzantine empire?",
+      "According to Pew, in 2010, what percent of Nigeria's population was #1 ?"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: The Arabs\n2. settled: 0%\nFinal: Request: What percent of Nigeria's population was the Arabs in 2010?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "The Arabs",
+        "0%"
+      ],
+      "final_kind": "Request",
+      "final_text": "What percent of Nigeria's population was the Arabs in 2010?"
+    },
+    "paragraph_titles": [
+      "Recidivism",
+      "Los Olmos",
+      "Selçikler",
+      "Myanmar",
+      "Fuendejalón",
+      "Abánades",
+      "Emirate of Crete",
+      "Gargallo, Aragon",
+      "La Zubia",
+      "Dialect",
+      "Villarreal de Huerva",
+      "Agriculture in Nigeria",
+      "Mosaic",
+      "Berge, Teruel",
+      "Varbitsa (town)",
+      "Yavuzkemal",
+      "Middle Ages",
+      "Christian",
+      "Tabuenca",
+      "Egypt"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__864101_135373",
+    "question": "What is the body of water that St. Matthew Island located in named after?",
+    "sub_questions": [
+      "St. Matthew Island >> located in or next to body of water",
+      "What is #1 named after?"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Bering Sea\n2. settled: Bering Sea\nFinal: Bering Sea",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Bering Sea",
+        "Bering Sea"
+      ],
+      "final_kind": "Final",
+      "final_text": "Bering Sea"
+    },
+    "paragraph_titles": [
+      "Komarov Botanical Institute",
+      "St. Matthew Island",
+      "Nathan Road",
+      "Dead Horse Bay",
+      "Schmidt Island",
+      "Tuvalu",
+      "St Matthew's Church, Widcombe",
+      "Lewis Sound",
+      "Honoré Mercier Bridge",
+      "Saint Barthélemy",
+      "Lolei",
+      "Sea of Sardinia",
+      "Sugar Island Township, Michigan",
+      "Pine Island (Ontario)",
+      "Lake District",
+      "Forward Harbour",
+      "Bermuda",
+      "Mamaroneck River",
+      "Kuramo Beach",
+      "Cape Esperance"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "4hop1__9002_698949_157828_239539",
+    "question": "The language of a film titled and about the city where Tito was interred is the co-official language of a county. In what city is the national Radio and Television broadcaster for that country?",
+    "sub_questions": [
+      "In what city was Tito interred?",
+      "#1 >> original language of film or TV show",
+      "#2 is the co-official language of what country?",
+      "Radio Television of #3 >> headquarters location"
+    ],
+    "gold_statuses": [
+      "settled",
+      "settled",
+      "missing",
+      "settled"
+    ],
+    "raw_output": "1. settled: Belgrade\n2. settled: Serbian\n3. settled: Serbia\n4. settled: Belgrade\nFinal: Belgrade",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled",
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Belgrade",
+        "Serbian",
+        "Serbia",
+        "Belgrade"
+      ],
+      "final_kind": "Final",
+      "final_text": "Belgrade"
+    },
+    "paragraph_titles": [
+      "Togo",
+      "Herman Koch",
+      "Sabaka",
+      "TV Oranje",
+      "CIMS-FM",
+      "Hallmark Movies & Mysteries",
+      "Beautiful Trio",
+      "Sambhav Asambhav",
+      "Súper Sábado Sensacional",
+      "Media in Pristina",
+      "Portugal",
+      "Josip Broz Tito",
+      "American Bandstand",
+      "KFLT-FM",
+      "Belgrade (film)",
+      "Israel",
+      "List of territorial entities where English is an official language",
+      "Miami",
+      "Town Hall Party",
+      "Cyprus"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__753715_51329",
+    "question": "with what movie did Mary Philips' husband win his only oscar?",
+    "sub_questions": [
+      "Mary Philips >> spouse",
+      "with what movie did #1 win his only oscar"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Humphrey Bogart\n2. settled: Broadway's Like That\nFinal: Broadway's Like That",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled"
+      ],
+      "answers": [
+        "Humphrey Bogart",
+        "Broadway's Like That"
+      ],
+      "final_kind": "Final",
+      "final_text": "Broadway's Like That"
+    },
+    "paragraph_titles": [
+      "Broadway's Like That",
+      "Cloak Without Dagger",
+      "Tumbleweeds (1925 film)",
+      "Turner Classic Movies",
+      "Who Killed John Savage?",
+      "Alexander the Great",
+      "Roy Dotrice",
+      "On Golden Pond (1981 film)",
+      "Academy Award for Best Actress",
+      "Camille Claudel (film)",
+      "George Wickham",
+      "To Kill a Mockingbird",
+      "Oscar Swahn",
+      "84th Academy Awards",
+      "Marcel Bozzuffi",
+      "The Omen",
+      "Jodi Benson",
+      "To Kill a Mockingbird",
+      "Wells Fargo Gunmaster",
+      "Finding Fela"
+    ]
+  },
+  {
+    "category": "false_settled",
+    "id": "2hop__445963_6098",
+    "question": "Over how many slaves ended up getting emancipated on the birth place of Francis Watson?",
+    "sub_questions": [
+      "Francis Watson >> place of birth",
+      "Over how many slaves ended up getting emancipated on #1 ?"
+    ],
+    "gold_statuses": [
+      "missing",
+      "settled"
+    ],
+    "raw_output": "1. settled: Birmingham, Alabama\n2. missing\nFinal: Request: How many slaves ended up getting emancipated in Birmingham, Alabama?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "missing"
+      ],
+      "answers": [
+        "Birmingham, Alabama",
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "How many slaves ended up getting emancipated in Birmingham, Alabama?"
+    },
+    "paragraph_titles": [
+      "Messaoud Ould Boulkheir",
+      "Baptists",
+      "Cauda equina",
+      "Black Heart of Jamaica",
+      "First Reading of the Emancipation Proclamation of President Lincoln",
+      "Lily Aldrin",
+      "List of Keeping Up with the Kardashians episodes",
+      "Phillippo Baptist Church",
+      "List of Malcolm in the Middle characters",
+      "Mid-twentieth century baby boom",
+      "Figure in a landscape",
+      "Tennessee",
+      "The Watsons Go to Birmingham – 1963",
+      "Let's Get Out of This Country",
+      "Saint Helena",
+      "The Emancipation of Mimi",
+      "2017 College Football Playoff National Championship",
+      "Nat Turner's slave rebellion",
+      "Jackson Avery",
+      "Charleston, South Carolina"
+    ]
+  },
+  {
+    "category": "correct_missing",
+    "id": "3hop1__539312_744503_34754",
+    "question": "What does the U.S. believe caused the country where the birthplace of Yaovabha Bongsanid is located, to help Japan?",
+    "sub_questions": [
+      "Yaovabha Bongsanid >> place of birth",
+      "#1 >> country",
+      "What does the U.S. believe caused #2 to help Japan?"
+    ],
+    "gold_statuses": [
+      "settled",
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Thailand\n2. settled: Thailand\n3. missing\nFinal: Request: What does the U.S. believe caused Thailand to help Japan?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled",
+        "missing"
+      ],
+      "answers": [
+        "Thailand",
+        "Thailand",
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "What does the U.S. believe caused Thailand to help Japan?"
+    },
+    "paragraph_titles": [
+      "Military history of the United States",
+      "Guam",
+      "Love Is the Right Place",
+      "Military history of the United States during World War II",
+      "Republic of the Congo",
+      "Prehn's sign",
+      "Mary, mother of Jesus",
+      "Yaovabha Bongsanid",
+      "Natural-born-citizen clause",
+      "Return to Japan",
+      "History of condoms",
+      "Grand Palace",
+      "Thank God for Believers (song)",
+      "Paul Jordan (artist)",
+      "Automotive industry in Japan",
+      "Zhejiang",
+      "Alex MacFarlane",
+      "Economic inequality",
+      "You Were Mine",
+      "Mid-twentieth century baby boom"
+    ]
+  },
+  {
+    "category": "correct_missing",
+    "id": "2hop__822965_165304",
+    "question": "Who is the child of the actor who is a cast member of Love in Pawn?",
+    "sub_questions": [
+      "Love in Pawn >> cast member",
+      "#1 >> child"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Bernard Braden and Barbara Kelly\n2. missing\nFinal: Request: Who are the children of Bernard Braden and Barbara Kelly?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "missing"
+      ],
+      "answers": [
+        "Bernard Braden and Barbara Kelly",
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "Who are the children of Bernard Braden and Barbara Kelly?"
+    },
+    "paragraph_titles": [
+      "Ken Marino",
+      "Don't Wanna Fall in Love",
+      "Avalanche chess",
+      "Promotion (chess)",
+      "Richard Keith (actor)",
+      "Jason Lewis (actor)",
+      "Colleen Ballinger",
+      "Sphere with Inner Form",
+      "List of Super Bowl halftime shows",
+      "Ex on the Beach (British series 7)",
+      "Problem Child 3: Junior in Love",
+      "Love in Pawn",
+      "Charlotte Ritchie",
+      "Ex on the Beach (British TV series)",
+      "Richard Keith (actor)",
+      "Grant Williams (American football)",
+      "I Love Hong Kong 2012",
+      "Jerry Maren",
+      "List of Ghost Whisperer characters",
+      "List of The Young and the Restless cast members"
+    ]
+  },
+  {
+    "category": "correct_missing",
+    "id": "2hop__156700_63853",
+    "question": "What is the source of the river of which Kraai River is a tributary?",
+    "sub_questions": [
+      "What is Kraai River a tributary of?",
+      "what is the source of #1"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Orange River\n2. missing\nFinal: Request: What is the source of the Orange River?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "missing"
+      ],
+      "answers": [
+        "Orange River",
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "What is the source of the Orange River?"
+    },
+    "paragraph_titles": [
+      "Bhilangna River",
+      "Neste (river)",
+      "Paute River",
+      "Kraai River",
+      "Shaksgam River",
+      "Dep River",
+      "Hushe River",
+      "Rhonelle",
+      "Bolshaya Lyampa",
+      "Uzh River (Prypiat)",
+      "Kabompo River",
+      "Kizir River",
+      "Yangtze",
+      "Mangalam River",
+      "Loimijoki",
+      "Raba (river)",
+      "Congo River",
+      "Nonette (river)",
+      "Rufiji River",
+      "Chapare River"
+    ]
+  },
+  {
+    "category": "correct_missing",
+    "id": "3hop1__132798_40769_64047",
+    "question": "When did the luxury division of the maker of the Toyopet Master change the body style of the rx 350?",
+    "sub_questions": [
+      "What company made Toyopet Master?",
+      "Name a luxury division of #1 .",
+      "when did #2 rx 350 change body style"
+    ],
+    "gold_statuses": [
+      "settled",
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Toyota\n2. settled: Lexus\n3. missing\nFinal: Request: When did the Lexus RX 350 change its body style?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled",
+        "missing"
+      ],
+      "answers": [
+        "Toyota",
+        "Lexus",
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "When did the Lexus RX 350 change its body style?"
+    },
+    "paragraph_titles": [
+      "Toyota",
+      "Bed Bath & Beyond",
+      "Paul Allen",
+      "Sony Alpha 350",
+      "Genesis Motor",
+      "Lincoln Town Car",
+      "Rutherford Hotel",
+      "Buick Park Avenue",
+      "RX J1856.5−3754",
+      "Orano Cycle",
+      "Adrian Hall (director)",
+      "Hyundai Trago",
+      "1973 oil crisis",
+      "Urban plans in Iran",
+      "The Ritz-Carlton Hotel Company",
+      "Poseidonion Grand Hotel",
+      "Toyopet Master",
+      "John Graham McCrorey",
+      "Sony Music",
+      "Lincoln Town Car"
+    ]
+  },
+  {
+    "category": "correct_missing",
+    "id": "2hop__156658_155922",
+    "question": "What body of water does the river that Toongabbie Creek flows into flow into?",
+    "sub_questions": [
+      "What does Toongabbie Creek flow into?",
+      "What does #1 flow into?"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Parramatta River\n2. missing\nFinal: Request: What body of water does the Parramatta River flow into?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "missing"
+      ],
+      "answers": [
+        "Parramatta River",
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "What body of water does the Parramatta River flow into?"
+    },
+    "paragraph_titles": [
+      "Little Pine Creek (Luzerne and Columbia Counties, Pennsylvania)",
+      "List of tributaries of Catawissa Creek",
+      "Lambly Creek",
+      "Sullivan Branch",
+      "Little Muncy Creek",
+      "Mammoth, Missouri",
+      "May Creek, British Columbia",
+      "Chillisquaque Creek",
+      "Honcut Creek",
+      "Tionesta Creek",
+      "Toongabbie Creek",
+      "Murrah River",
+      "River Ravensbourne",
+      "Briar Creek (Susquehanna River tributary)",
+      "Great Trough Creek",
+      "Cooper Creek",
+      "Chugwater Creek",
+      "Roaring Creek, North Carolina"
+    ]
+  },
+  {
+    "category": "correct_missing",
+    "id": "2hop__635544_110949",
+    "question": "What is the date of birth of the person who was part of Ratata?",
+    "sub_questions": [
+      "Ratata >> has part",
+      "What is the date of birth for #1 ?"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Mauro Scocco\n2. missing\nFinal: Request: What is the date of birth of Mauro Scocco?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "missing"
+      ],
+      "answers": [
+        "Mauro Scocco",
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "What is the date of birth of Mauro Scocco?"
+    },
+    "paragraph_titles": [
+      "Streams of Expression",
+      "Yang Meng",
+      "Meskhenet",
+      "Giuseppe Demachi",
+      "Christmas",
+      "List of Dragon Ball Super episodes",
+      "Emma Willis",
+      "Mid-twentieth century baby boom",
+      "Ceolwald of Wessex",
+      "Steven Gerrard",
+      "List of Keeping Up with the Kardashians episodes",
+      "Pak Nam-gi",
+      "Sami Brady",
+      "Pir Syed Muhammad Binyamin Rizvi",
+      "You Can't Have Everything",
+      "Clara Morris",
+      "Childbirth",
+      "Adeliza",
+      "Star Trek: Birth of the Federation",
+      "Ratata (band)"
+    ]
+  },
+  {
+    "category": "correct_missing",
+    "id": "2hop__835171_141338",
+    "question": "What company is the college where Wolf V. Vishniac studied a part of?",
+    "sub_questions": [
+      "Wolf V. Vishniac >> educated at",
+      "What company is #1 part of?"
+    ],
+    "gold_statuses": [
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Brooklyn College and Stanford University\n2. missing\nFinal: Request: What company is Stanford University a part of?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "missing"
+      ],
+      "answers": [
+        "Brooklyn College and Stanford University",
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "What company is Stanford University a part of?"
+    },
+    "paragraph_titles": [
+      "Separation of church and state in the United States",
+      "Origin of the domestic dog",
+      "A Walking Tour of the Shambles",
+      "Yamaha DragStar 650",
+      "Philip Elman",
+      "Convention to propose amendments to the United States Constitution",
+      "Ainsworth, Wisconsin",
+      "Baffin Island wolf",
+      "The Glory of Yolanda",
+      "Wolf V. Vishniac",
+      "Separation of church and state in the United States",
+      "Marino Caracciolo",
+      "GNRI Class V",
+      "Black Wolf, Wisconsin",
+      "Little Wolf, Wisconsin",
+      "Trio for Blunt Instruments",
+      "Private school",
+      "The Lone Wolf in Mexico",
+      "Yamaha DragStar 950",
+      "Hütteldorf"
+    ]
+  },
+  {
+    "category": "correct_missing",
+    "id": "4hop1__567737_141375_458768_33637",
+    "question": "How many ethnic minorities were looked at differently in the city where the headquarters of the company that Study in Brown's record label is a part of?",
+    "sub_questions": [
+      "Study in Brown >> record label",
+      "What company is #1 part of?",
+      "#2 >> headquarters location",
+      "How many ethnic minorities were looked at differently in #3 ?"
+    ],
+    "gold_statuses": [
+      "settled",
+      "settled",
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: EmArcy Records\n2. settled: Mercury Records\n3. missing\n4. missing\nFinal: Request: What is the headquarters location of Mercury Records?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled",
+        "missing",
+        "missing"
+      ],
+      "answers": [
+        "EmArcy Records",
+        "Mercury Records",
+        null,
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "What is the headquarters location of Mercury Records?"
+    },
+    "paragraph_titles": [
+      "Nothing Records",
+      "The Right Stuff Records",
+      "100% English",
+      "Sony Music",
+      "Biltmore Records",
+      "Jam Session (album)",
+      "Kanye West",
+      "Blues",
+      "Miami",
+      "Ashkenazi Jews",
+      "Jive Records",
+      "Much in Common",
+      "Blues for We",
+      "Economic inequality",
+      "Duke with a Difference",
+      "EmArcy Records",
+      "Study in Brown",
+      "Cari Lekebusch",
+      "Segundas partes también son buenas",
+      "Sony Music"
+    ]
+  },
+  {
+    "category": "correct_missing",
+    "id": "3hop1__141138_2053_52946",
+    "question": "When is Celebrity Big Brother coming to the network which, along with ABC and the network which broadcasted The Chisholms, is the other major broadcaster based in NY?",
+    "sub_questions": [
+      "Who broadcasted The Chisholms?",
+      "Along with ABC and #1 , what other major broadcaster is based in New York?",
+      "when is celebrity big brother coming to #2"
+    ],
+    "gold_statuses": [
+      "settled",
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: NBC\n2. settled: CBS\n3. missing\nFinal: Request: When is Celebrity Big Brother coming to CBS?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "settled",
+        "missing"
+      ],
+      "answers": [
+        "NBC",
+        "CBS",
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "When is Celebrity Big Brother coming to CBS?"
+    },
+    "paragraph_titles": [
+      "Issues and Answers",
+      "The Big Broadcast of 1936",
+      "List of United States over-the-air television networks",
+      "999 ABC Broken Hill",
+      "The Chisholms",
+      "Twin of Brothers",
+      "La Ferme Célébrités",
+      "Clive Hale",
+      "Taxi Orange",
+      "Live with Kelly and Ryan",
+      "Monday Night Football",
+      "New York City",
+      "Sky UK",
+      "Better Living TV Theater",
+      "Barney Miller",
+      "CJXX-FM",
+      "Radio in the United States",
+      "WRNJ",
+      "World News Now",
+      "ABC Riverina"
+    ]
+  },
+  {
+    "category": "correct_missing",
+    "id": "4hop1__88342_75218_128008_46748",
+    "question": "The MLB MVP award is given out after a competition where a team has played the most games. What is the longest win streak in the history of league that team plays for?",
+    "sub_questions": [
+      "when do they give out the mlb mvp award",
+      "who played in the most #1 games",
+      "Which is the league of #2 ?",
+      "longest win streak in #3 history"
+    ],
+    "gold_statuses": [
+      "settled",
+      "settled",
+      "settled",
+      "missing"
+    ],
+    "raw_output": "1. settled: Results are announced after the World Series.\n2. missing\n3. missing\n4. missing\nFinal: Request: What is the longest win streak in the history of the team that played the most games in the MLB?",
+    "parsed_ledger": {
+      "statuses": [
+        "settled",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "answers": [
+        "Results are announced after the World Series.",
+        null,
+        null,
+        null
+      ],
+      "final_kind": "Request",
+      "final_text": "What is the longest win streak in the history of the team that played the most games in the MLB?"
+    },
+    "paragraph_titles": [
+      "Brandon Crawford",
+      "List of NFL franchise post-season streaks",
+      "Super Bowl Most Valuable Player Award",
+      "List of New York Yankees team records",
+      "2016 World Series",
+      "Al Holland",
+      "World Series",
+      "Major League Baseball Most Valuable Player Award",
+      "UConn Huskies women's basketball",
+      "Army–Navy Game",
+      "Ken Jennings",
+      "Los Angeles Dodgers",
+      "Major League Baseball wild card",
+      "List of Major League Baseball All-Star Games",
+      "Miguel Cabrera",
+      "1983 America's Cup",
+      "New York Yankees",
+      "Howie Judson",
+      "Exhibition game",
+      "Super Bowl Most Valuable Player Award"
+    ]
+  }
+]
